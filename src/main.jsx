@@ -12,6 +12,7 @@ import {
   CheckCircle2, Monitor, Cloud, FileCode2,
   CloudRain, Map, ShieldCheck
 } from "lucide-react";
+import Chatbot from "./Chatbot";
 import "./styles.css";
 
 // ---------------------------------------------
@@ -25,7 +26,7 @@ const profile = {
   email: "rajpurohitrani57@gmail.com",
   github: "https://github.com/rajpurohitrani57-dotcom",
   linkedin: "https://linkedin.com/in/rani-rajpurohit-3901103a5",
-  resume: "/resume.pdf",
+  resume: "/images/resume.pdf",
 };
 
 // ---------------------------------------------
@@ -1144,6 +1145,7 @@ function App() {
       </main>
 
       <Footer />
+    <Chatbot />
     </div>
   );
 }

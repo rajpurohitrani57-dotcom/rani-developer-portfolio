@@ -481,24 +481,31 @@ main,
 .hero-socials {
   display: flex;
   align-items: center;
-  gap: 19px;
-  margin-top: 43px;
+  gap: 22px;
+  margin-top: 25px;
   color: #929bb0;
+  flex-wrap: wrap;
 }
 
 .hero-socials a {
-  transition: all 0.25s;
+    display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.25s ease, transform 0.25s ease;
 }
 
 .hero-socials a:hover {
   color: var(--cyan);
-  transform: translateY(-4px);
+  transform: translateY(-2px);
 }
 
 .social-divider {
   width: 1px;
   height: 18px;
   background: var(--border);
+   background: rgba(255, 255, 255, 0.2);
 }
 
 .location-text {
