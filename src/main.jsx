@@ -13,6 +13,7 @@ import {
   CloudRain, Map, ShieldCheck
 } from "lucide-react";
 import Chatbot from "./Chatbot";
+import VoiceAssistant from "./VoiceAssistant";
 import "./styles.css";
 
 // ---------------------------------------------
@@ -1146,6 +1147,7 @@ function App() {
 
       <Footer />
     <Chatbot />
+    <VoiceAssistant />
     </div>
   );
 }
